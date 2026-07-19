@@ -1,2 +1,14 @@
-# research_assistant
-Research Assistant
+# Research Assistant
+Research Assistant in Python
+\
+\
+Tech stack:
+- LLM: Ollama
+- Frameworks: LangChain, LangGraph
+- Tools: Tavily API, ArXiv API
+- UI: Gradio
+
+Create a Tavily API account using the link below and get a Tavily API Key:
+\
+\
+https://www.tavily.com/
